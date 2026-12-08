@@ -1,0 +1,23 @@
+Breakpoint 1 at 0x401850
+Breakpoint 2 at 0x401840
+Breakpoint 3 at 0x405960
+warning: Error disabling address space randomization: Operation not permitted
+OBS-01 MARK-ENTRY  event=1(propose#1) mode=0(propose) edx=0 rcx=0x4a5b60 *rcx=884
+OBS-02   pre  values=[884, 873, 418, 785, 941, 816, 839, 881, 427] state=[0, 0, 0, 0, 0, 0, 0, 0, 0]
+OBS-03 CHECKPOINT event=1(propose#1) mode=0(propose) state=[3, 1, 0, 0, 0, 1, 884, 0, 0]
+OBS-04   post values=[884, 873, 418, 785, 941, 816, 839, 881, 427] effective_head=884
+OBS-05 MARK-ENTRY  event=2(commit#1) mode=1(commit) edx=884 rcx=0x4a5b60 *rcx=884
+OBS-06   pre  values=[884, 873, 418, 785, 941, 816, 839, 881, 427] state=[3, 1, 0, 0, 0, 1, 884, 0, 0]
+OBS-07 CHECKPOINT event=2(commit#1) mode=1(commit) state=[3, 2, 1, 884, 0, 1, 884, 0, 0]
+OBS-08   post values=[884, 873, 418, 785, 941, 816, 839, 881, 427] effective_head=884
+OBS-09 MARK-ENTRY  event=3(revert#1) mode=0(propose) edx=884 rcx=0x4a5b64 *rcx=873
+OBS-10   pre  values=[884, 873, 418, 785, 941, 816, 839, 881, 427] state=[3, 2, 1, 884, 0, 1, 884, 0, 0]
+OBS-11 CHECKPOINT event=3(revert#1) mode=0(propose) state=[3, 3, 0, 884, 0, 1, 873, 0, 0]
+OBS-12   post values=[884, 873, 418, 785, 941, 816, 839, 881, 427] effective_head=884
+OBS-13 MARK-ENTRY  event=4(propose#2) mode=2(revert) edx=884 rcx=0x4a5b64 *rcx=873
+OBS-14   pre  values=[884, 873, 418, 785, 941, 816, 839, 881, 427] state=[3, 3, 0, 884, 0, 1, 873, 0, 0]
+OBS-15 CHECKPOINT event=4(propose#2) mode=2(revert) state=[3, 4, 2, 884, 0, 1, 873, 0, 0]
+OBS-16   post values=[884, 873, 418, 785, 941, 816, 839, 881, 427] effective_head=884
+OBS-17 PRINTF final_arg=884 values=[884, 873, 418, 785, 941, 816, 839, 881, 427]
+final=884
+[Inferior 1 (process 351) exited normally]
